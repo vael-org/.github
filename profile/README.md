@@ -1,5 +1,4 @@
 <!-- Written for: people who land on the organization's GitHub page (possible clients and other developers). -->
-<!-- Before publishing: fill in the contact line at the bottom. -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vael-org/.github/main/profile/banner-dark.png">
@@ -74,7 +73,7 @@
 
 Tell us what you're building. We work in **English** and **Burmese**.
 
-<!-- Contact line: add the real email or website here before publishing, for example:  hello@your-domain  ·  https://your-domain -->
+<a href="mailto:team@vael.build">team@vael.build</a> · <a href="https://vael.build">vael.build</a>
 
 <br>
 
