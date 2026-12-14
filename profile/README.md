@@ -2,8 +2,8 @@
 <!-- Before publishing: fill in the contact line at the bottom. -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vael-org/.github/main/profile/assets/banner-dark.png">
-  <img alt="Vael, software studio. Less noise. More product." src="https://raw.githubusercontent.com/vael-org/.github/main/profile/assets/banner-light.png" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vael-org/.github/main/profile/banner-dark.png">
+  <img alt="Vael, software studio. Less noise. More product." src="https://raw.githubusercontent.com/vael-org/.github/main/profile/banner-light.png" width="100%">
 </picture>
 
 <br>
