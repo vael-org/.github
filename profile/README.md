@@ -13,10 +13,6 @@
   We start from how your business really runs — then ship software your people can actually use.
 </p>
 
-<p align="center">
-  <code>We listen first</code> &nbsp;→&nbsp; <code>cut the noise</code> &nbsp;→&nbsp; <code>build what's left</code> &nbsp;→&nbsp; <code>then ship it</code>
-</p>
-
 <br>
 
 ## What we build
