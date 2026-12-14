@@ -1,26 +1,33 @@
-# Vael
+<p align="center">
+  <img src="./assets/banner.svg" alt="Vael: we design and build mobile, web and AI products" width="100%">
+</p>
 
-We are a small software studio. We design and build mobile apps, web platforms and AI-powered products, from first idea to launch and beyond.
+<p align="center">
+  We are a small software studio. We take products from first idea to launch, and stay around after.
+</p>
 
-## What we build
+<br>
 
-- **Mobile apps:** iOS and Android
-- **Web and ecommerce:** fast, responsive sites and platforms
-- **Backend and data:** APIs, databases, integrations
-- **AI integration:** assistants and features built on modern language models
-- **Technical advisory:** architecture reviews, hiring support, second opinions
+<p align="center">
+  <img src="./assets/services.svg" alt="What we build: mobile apps for iOS and Android; web platforms and ecommerce; backend, APIs and databases; AI assistants on modern language models; technical advisory on architecture and hiring" width="100%">
+</p>
 
-## How we work
+<br>
 
-1. **Requirements:** we read your PRD/FRD (or help shape it) and agree a clear scope.
-2. **Build:** in milestones, with regular updates you can see.
-3. **Handover:** code, documentation and access, all yours.
-4. **One free month of bug fixes** after handover.
-5. **Optional maintenance** when you need us after that.
+<h3 align="center">How we work</h3>
 
-## Contact
+<p align="center">
+  <b>Requirements</b> &nbsp;→&nbsp; <b>Build in milestones</b> &nbsp;→&nbsp; <b>Handover</b> &nbsp;→&nbsp; <b>1 free month of bug fixes</b> &nbsp;→&nbsp; <b>Maintenance</b>
+</p>
 
-- Website: <!-- TODO: add once live -->
-- Email: <!-- TODO: hello@<domain> once set up -->
+<p align="center">
+  <sub>Clear scope up front · regular updates you can see · the code and access are yours</sub>
+</p>
 
-<!-- Our client and product work lives in private repositories. -->
+<br>
+
+<p align="center">
+  <!-- TODO: add once live -->
+  <!-- <a href="https://DOMAIN">Website</a> &nbsp;·&nbsp; <a href="mailto:hello@DOMAIN">hello@DOMAIN</a> -->
+  <sub>Client and product work lives in private repositories.</sub>
+</p>
